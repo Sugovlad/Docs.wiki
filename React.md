@@ -1,1 +1,1 @@
-Welcome to the Docs wiki!
+React lib setup:  https://dev.to/sidv93/component-library-setup-with-react-typescript-and-rollup-onj
