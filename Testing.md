@@ -1,7 +1,7 @@
 # Network
 ## Network restriction
-To set network restriction: https://github.com/magnific0/wondershaper
-sudo ./wondershaper -a enp42s0 -d(upload) 2000 (in kb)
+To set network restriction: https://github.com/magnific0/wondershaper  
+sudo ./wondershaper -a enp42s0 -d(upload) 2000 (in kb)  
 sudo ./wondershaper -a enp42s0 -d(upload) -c (clear)
 
 ## Drop udp
