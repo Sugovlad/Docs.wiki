@@ -1,1 +1,1 @@
-https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#table-of-contents    <-- Markdown cheetheets   
+https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet#table-of-contents    <-- Markdown cheetsheets   
